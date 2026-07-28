@@ -5,4 +5,4 @@ pull_request:
     jobs:
     build:
         runs-on: ubuntu-latest
-            if: contains(github.event.pull_request.labels.*.name, 'stage')
+        if: contains(github.event.pull_request.labels.*.name, 'stage')
